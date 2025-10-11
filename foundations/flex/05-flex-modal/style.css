@@ -67,3 +67,29 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+/*Changes*/
+
+.top {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+.icon {
+  align-self: stretch;
+}
+.close-button {
+  margin-left: auto;
+}
+.text, .continue {
+  margin-left: 52px;
+}
+.header {
+  font-size: large;
+  font-weight: bold;
+}
+.modal {
+  padding: 10px;
+}
