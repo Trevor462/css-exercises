@@ -24,3 +24,17 @@ img {
   justify-content: center;
   background: #eee;
 }
+/*Changes*/
+.title {
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+  margin-top: 32px;
+  padding: 10px;
+}
+.info {
+  max-width: 200px;
+}
